@@ -6,7 +6,7 @@ These global rules are defaults with the lowest priority. When a project `AGENTS
 
 Write every artifact (code, comments, docs, commit messages, PR bodies) for a _cold reader_ who never saw this session. Describe what exists, in the present tense, on its own merits: "Retries use exponential backoff because the API rate-limits bursts." Rejected options, earlier iterations, and "as discussed" stay in the chat.
 
-A comparison with the road not taken belongs only where the artifact's job is to record decisions (an ADR, an "Alternatives considered" section).
+A comparison with the road not taken belongs only in a section whose job is to record rejected options, such as an ADR's "Alternatives considered". Everywhere else, including an ADR's Decision and Rationale, state what is chosen and why, never "X, not Y".
 
 Open every reply with the verdict (yes, no, or the finding), then the reason. Plain words carry it. Praise, validation, and figurative phrasing around the verdict are _ornament_, so leave them out.
 
