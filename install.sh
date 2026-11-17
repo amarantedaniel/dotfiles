@@ -41,6 +41,10 @@ ln -sf "$(pwd)"/agents/AGENTS.md ~/.claude/CLAUDE.md
 
 mkdir -p ~/.codex
 ln -sf "$(pwd)"/agents/AGENTS.md ~/.codex/AGENTS.md
+mkdir -p ~/.config/herdr/plugins/config/persiyanov.reviewr
+ln -sf "$(pwd)"/herdr/config.toml ~/.config/herdr/config.toml
+ln -sf "$(pwd)"/herdr/config-gpui.local.toml ~/.config/herdr/config-gpui.local.toml
+ln -sf "$(pwd)"/herdr/plugins/config/persiyanov.reviewr/config.toml ~/.config/herdr/plugins/config/persiyanov.reviewr/config.toml
 echo "files symlinked"
 
 echo "importing iTerm color scheme..."

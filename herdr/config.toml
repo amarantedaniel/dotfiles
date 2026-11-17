@@ -1,0 +1,17 @@
+onboarding = false
+
+[ui.sound]
+enabled = false
+
+[ui]
+status_indicators = "dots"
+
+[keys]
+previous_tab = ["prefix+p", "prefix+left"]
+next_tab = ["prefix+n", "prefix+right"]
+
+[[keys.command]]
+key = "cmd+r"
+type = "plugin_action"
+command = "persiyanov.reviewr.toggle"
+description = "toggle reviewr"
