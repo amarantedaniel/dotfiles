@@ -53,11 +53,6 @@ ln -sf "$(pwd)"/gh/config.yml ~/.config/gh/config.yml
 mkdir -p ~/.config/mise
 ln -sf "$(pwd)"/mise/config.toml ~/.config/mise/config.toml
 
-mkdir -p ~/.claude
-ln -sf "$(pwd)"/agents/AGENTS.md ~/.claude/CLAUDE.md
-
-mkdir -p ~/.codex
-ln -sf "$(pwd)"/agents/AGENTS.md ~/.codex/AGENTS.md
 mkdir -p ~/.config/herdr/plugins/config/persiyanov.reviewr
 ln -sf "$(pwd)"/herdr/config.toml ~/.config/herdr/config.toml
 ln -sf "$(pwd)"/herdr/config-gpui.local.toml ~/.config/herdr/config-gpui.local.toml

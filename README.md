@@ -36,7 +36,6 @@ cd dotfiles
 | `gh/` | `~/.config/gh/config.yml` | GitHub CLI settings (no auth — that stays untracked) |
 | `mise/` | `~/.config/mise/config.toml` | Global language version defaults (ruby/node/python) |
 | `herdr/` | `~/.config/herdr/config.toml`, `~/.config/herdr/config-gpui.local.toml`, `~/.config/herdr/plugins/config/persiyanov.reviewr/config.toml` | Herdr shortcuts and UI, Sheprd layout, Reviewr preferences |
-| `agents/` | `~/.claude/CLAUDE.md`, `~/.codex/AGENTS.md` | Global coding-agent preferences |
 
 Herdr stores user settings as individual symlinks so generated defaults,
 runtime state, and installed plugins remain local. `config-gpui.toml` is
