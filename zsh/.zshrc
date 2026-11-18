@@ -65,3 +65,7 @@ alias jira='open https://truecaller.atlassian.net/browse/$(git rev-parse --abbre
 
 export PATH="$HOME/.local/bin:$PATH"
 eval "$(mise activate zsh)"
+
+# Added by LM Studio CLI (lms)
+export PATH="$PATH:/Users/daniel/.lmstudio/bin"
+# End of LM Studio CLI section
