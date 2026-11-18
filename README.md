@@ -18,9 +18,7 @@ cd dotfiles
    and powerlevel10k plugins/theme
 2. Install Homebrew if missing, then `brew bundle` from the `Brewfile`
 3. Symlink every tracked config into place (see table below)
-4. Open the iTerm color scheme so it can be imported — iTerm doesn't let this
-   happen non-interactively, so confirm the import dialog manually
-5. `chsh` into zsh if it isn't already the login shell (will prompt for your
+4. `chsh` into zsh if it isn't already the login shell (will prompt for your
    password)
 
 ## What's tracked
@@ -31,8 +29,7 @@ cd dotfiles
 | `vim/` | `~/.vimrc` | Vim defaults |
 | `zsh/` | `~/.zshrc`, `~/.zshenv` | Shell config — see below for the split |
 | `vscode/` | `~/Library/Application Support/Code/User/settings.json` | VS Code settings |
-| `iterm/` | *(opened, not symlinked)* | iTerm2 Everforest color scheme |
-| `ghostty/` | `~/.config/ghostty/config` | Ghostty terminal config, same Everforest theme |
+| `ghostty/` | `~/.config/ghostty/config` | Ghostty terminal config with the Everforest theme |
 | `gh/` | `~/.config/gh/config.yml` | GitHub CLI settings (no auth — that stays untracked) |
 | `mise/` | `~/.config/mise/config.toml` | Global language version defaults (ruby/node/python) |
 | `herdr/` | `~/.config/herdr/config.toml`, `~/.config/herdr/config-gpui.local.toml`, `~/.config/herdr/plugins/config/persiyanov.reviewr/config.toml` | Herdr shortcuts and UI, Sheprd layout, Reviewr preferences |

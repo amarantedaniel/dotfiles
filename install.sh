@@ -59,7 +59,4 @@ ln -sf "$(pwd)"/herdr/config-gpui.local.toml ~/.config/herdr/config-gpui.local.t
 ln -sf "$(pwd)"/herdr/plugins/config/persiyanov.reviewr/config.toml ~/.config/herdr/plugins/config/persiyanov.reviewr/config.toml
 echo "files symlinked"
 
-echo "importing iTerm color scheme..."
-open "$(pwd)"/iterm/Everforest.itermcolors
-
 [ "$SHELL" != "$(command -v zsh)" ] && chsh -s "$(command -v zsh)"
