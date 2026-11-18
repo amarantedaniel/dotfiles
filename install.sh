@@ -12,10 +12,27 @@ echo "installing oh-my-zsh..."
 echo "oh-my-zsh installed"
 
 echo "installing homebrew..."
-[ ! -f "$(command -v brew)" ] && /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+if ! command -v brew >/dev/null 2>&1; then
+  /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+fi
+
+if [ -d /opt/homebrew ]; then
+  BREW_PREFIX=/opt/homebrew
+else
+  BREW_PREFIX=/usr/local
+fi
+eval "$("$BREW_PREFIX"/bin/brew shellenv)"
+grep -qF 'brew shellenv' ~/.zprofile 2>/dev/null || echo "eval \"\$($BREW_PREFIX/bin/brew shellenv)\"" >> ~/.zprofile
 echo "homebrew installed"
 
-brew bundle
+echo "installing packages from Brewfile..."
+if ! brew bundle --file="$(pwd)/Brewfile"; then
+  echo "warning: some Brewfile dependencies failed to install."
+  echo "  If it's a cask like slack/google-chrome failing with 'chgrp: Operation not permitted',"
+  echo "  that app is likely already installed outside Homebrew - grant Full Disk Access to"
+  echo "  your terminal app in System Settings > Privacy & Security and re-run, or remove the"
+  echo "  existing /Applications copy first. Continuing..."
+fi
 
 echo "symlinking dotfiles..."
 ln -sf "$(pwd)"/vim/.vimrc ~/.vimrc
